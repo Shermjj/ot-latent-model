@@ -495,12 +495,14 @@ We next consider the MNIST rotation setup in Section~\ref{subsec:image-dataset},
 
 We provide further experimental details and results in Appendices~\ref{app:spheres} and~\ref{app:mnist-variants}. 
 
+Finally, the computational cost of each method is discussed in Appendix~\ref{app:cost}.
+
 \section{Conclusion and Limitations}
 \label{sec:concl}
 
 We propose a novel latent variable model for local manifold estimation leveraging a pretrained OT flow, which models the preimage of the target manifold in the reference space, and pushes it through the OT map to obtain a curved manifold in data space. We show theoretically that the normal contraction property of the OT map reduces the linearization error of this model. Experiments on controlled and real-world datasets illustrate the effectiveness of our method.
 
-Our method has several limitations, which suggest directions for future research. First, our method depends on the accuracy of the pretrained flow. In particular, the setting where the flow is trained on a broader dataset than the target manifold resembles transfer learning, and extending this to larger pretrained generative models is an interesting direction. Second, the anisotropic contraction property of the OT flow is verified empirically only on low-dimensional examples, and whether it continues to hold for higher-dimensional datasets is an open question. Third, our model assumes that the intrinsic dimension $m$ is known a priori, and future work could consider how to determine it automatically. Finally, estimating the parameters of our latent manifold model remains challenging in high dimensions, and developing more efficient estimation approaches is a useful direction.
+Our method has several limitations, which suggest directions for future research. First, our method depends on the accuracy of the pretrained flow. In particular, the setting where the flow is trained on a broader dataset than the target manifold resembles transfer learning, and extending this to larger pretrained generative models is an interesting direction. Second, the anisotropic contraction property of the OT flow is verified empirically only on low-dimensional examples, and whether it continues to hold for higher-dimensional datasets is an open question. Third, our model assumes that the intrinsic dimension $m$ is known a priori, and future work could consider how to determine it automatically. Finally, estimating the parameters of our latent manifold model, which in our work is based on simulation-based inference, remains challenging in high dimensions and computationally demanding, and developing more efficient estimation approaches is a useful direction.
 
 \begin{ack}
         The authors thank the three anonymous reviewers for their constructive feedback. SK was supported by the EPSRC Centre for Doctoral Training in Computational Statistics and Data Science, grant number EP/S023569/1.
@@ -816,6 +818,38 @@ All experiments use flows pretrained with OT-CFM \citep{tong2024improving}, with
 \end{table}
 
 All experiments were run on a single NVIDIA RTX 4090 GPU, except for the noisy circle, which was run on CPU.
+
+\section{Computational Cost}
+\label{app:cost}
+
+In this section, we discuss the computational costs of our method. Our method uses the pretrained flow only through evaluations of $G_\theta$ and $G_\theta^{-1}$, and through products with its Jacobian. In particular, note that the inverse Hessian of Proposition~\ref{prop:manifold_preserving} is a theoretical quantity, and is not actually computed. Let $S$ be the number of integration steps for the flow and $C_\theta$ the cost of one evaluation of the velocity field. A single query point requires the leading $k$ singular vectors of the Jacobian $J_{G_\theta}(w_0)$, computed once, and $K$ updates, each of which simulates $B$ datasets of $N$ observations with $m$ Jacobian--vector products (JVPs) per observation, for a leading cost of $O\bigl(K B N (1+m)\, S\, C_\theta\bigr)$. Note that neither step requires the use of the full Jacobian, since singular vectors can be obtained from products with the Jacobian alone, as we do for the COIL-20 dataset (Appendix~\ref{app:c20-exp}). In comparison, Jacobian-SVD requires only the singular vectors, at a cost of $O\bigl(d\, S\, C_\theta + d^3\bigr)$ when the Jacobian is formed, while Pullback PCA requires $N$ evaluations of $G_\theta^{-1}$, at a cost of $O\bigl(N S\, C_\theta\bigr)$, and Local PCA and MMLS only require an SVD of the observations, at a cost of $O\bigl(N d \min(N, d)\bigr)$. Hence our method is relatively more computationally expensive.
+
+Table~\ref{tab:cost} reports the time taken to fit one query point on a single NVIDIA RTX 4090 GPU, with the settings of Table~\ref{tab:fsm-settings}. Our method takes between 84 and 159 seconds, and the baseline approaches take at most 8 seconds. In particular, simulation (flow evaluations and noise projection) accounts for more than 96\% of the time spent in the updates of our method. Pretraining a flow is a one-time cost of between 52 seconds and 18 minutes. The accuracy also depends on the number of updates, we find that on the MNIST dataset (Appendix~\ref{app:mnist-exp}) at $N = 10$ and $r = 20^\circ$, with 80 updates instead of 150, the time roughly halves and the Set RMS increases from 0.050 to 0.092, which is roughly comparable to that of MMLS (0.084). The additional computational time is the price of simulation-based inference, which is particularly heavy in our method, as each simulation requires integrating the OT flow. Reducing this cost is among the directions for future work noted in Section~\ref{sec:concl}.
+
+\begin{table}[H]
+  \centering
+  \small
+  \caption{Time taken to fit one query, in seconds, with $N = 10, 20, 4, 20$ and $32$ local observations respectively. The first row is the number of simulated observations $K \times B \times N$ of our method, and the indented rows break down its time.}
+  \label{tab:cost}
+  \begin{tabular}{@{}lccccc@{}}
+    \toprule
+    & MNIST & Frey Faces & COIL-20 & Head turning & Wavy ring \\
+    \midrule
+    Simulated observations & 384{,}000 & 819{,}200 & 163{,}840 & 409{,}600 & 3{,}276{,}800 \\
+    \midrule
+    Ours                   & 83.6     & 136.4    & 88.0     & 147.4    & 159.1    \\
+    \quad singular vectors & 2.4      & 0.8      & 24.2     & 2.0      & 0.6      \\
+    \quad flow evaluations & 79.6     & 93.1     & 61.5     & 124.0    & 158.3    \\
+    \quad noise projection & 0.1      & 42.1     & 0.2      & 21.0     & 0.1      \\
+    \quad score estimation & 1.2      & 0.2      & 0.5      & 0.2      & 0.1      \\
+    \quad other            & 0.2      & 0.2      & 1.6      & 0.2      & 0.2      \\
+    \midrule
+    Jacobian-SVD           & 2.4      & 0.8      & 7.3      & 2.0      & 0.6      \\
+    Pullback PCA           & 1.0      & 0.7      & 1.5      & 1.5      & 6.4      \\
+    MMLS, Local PCA        & $< 0.01$ & $< 0.01$ & $< 0.01$ & $< 0.01$ & $< 0.01$ \\
+    \bottomrule
+  \end{tabular}
+\end{table}
 
 \clearpage
 \section{Additional Experimental Results}
