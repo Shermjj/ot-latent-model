@@ -1,0 +1,41 @@
+{
+  "study": "ablations/noise_sensitivity",
+  "dataset": "curves",
+  "methods": ["fsm"],
+  "repeats": 5,
+  "queries": ["wavy_ring_r2"],
+  "noise_sd": 0.075,
+  "conditions": [
+    {"count": 32, "dimension": 1, "known_noise_sd": 0.075, "noise_sd": 0.075, "normal_multiplier": 0, "radius": 0.4, "sweep": "normal", "tangent_multiplier": 0.0, "x": 0},
+    {"count": 32, "dimension": 1, "known_noise_sd": 0.075, "noise_sd": 0.075, "normal_multiplier": 0.5, "radius": 0.4, "sweep": "normal", "tangent_multiplier": 0.0, "x": 0.5},
+    {"count": 32, "dimension": 1, "known_noise_sd": 0.075, "noise_sd": 0.075, "normal_multiplier": 1, "radius": 0.4, "sweep": "normal", "tangent_multiplier": 0.0, "x": 1},
+    {"count": 32, "dimension": 1, "known_noise_sd": 0.075, "noise_sd": 0.075, "normal_multiplier": 1.5, "radius": 0.4, "sweep": "normal", "tangent_multiplier": 0.0, "x": 1.5},
+    {"count": 32, "dimension": 1, "known_noise_sd": 0.075, "noise_sd": 0.075, "normal_multiplier": 2, "radius": 0.4, "sweep": "normal", "tangent_multiplier": 0.0, "x": 2},
+    {"count": 32, "dimension": 1, "known_noise_sd": 0.075, "noise_sd": 0.075, "normal_multiplier": 1.0, "radius": 0.4, "sweep": "tangent", "tangent_multiplier": 0, "x": 0},
+    {"count": 32, "dimension": 1, "known_noise_sd": 0.075, "noise_sd": 0.075, "normal_multiplier": 1.0, "radius": 0.4, "sweep": "tangent", "tangent_multiplier": 0.5, "x": 0.5},
+    {"count": 32, "dimension": 1, "known_noise_sd": 0.075, "noise_sd": 0.075, "normal_multiplier": 1.0, "radius": 0.4, "sweep": "tangent", "tangent_multiplier": 1, "x": 1},
+    {"count": 32, "dimension": 1, "known_noise_sd": 0.075, "noise_sd": 0.075, "normal_multiplier": 1.0, "radius": 0.4, "sweep": "tangent", "tangent_multiplier": 1.5, "x": 1.5},
+    {"count": 32, "dimension": 1, "known_noise_sd": 0.075, "noise_sd": 0.075, "normal_multiplier": 1.0, "radius": 0.4, "sweep": "tangent", "tangent_multiplier": 2, "x": 2},
+    {"count": 32, "dimension": 1, "known_noise_sd": 0.0, "noise_sd": 0.0, "normal_multiplier": 1.0, "radius": 0.4, "sweep": "noise", "tangent_multiplier": 0.0, "x": 0.0},
+    {"count": 32, "dimension": 1, "known_noise_sd": 0.0375, "noise_sd": 0.0375, "normal_multiplier": 1.0, "radius": 0.4, "sweep": "noise", "tangent_multiplier": 0.0, "x": 0.0375},
+    {"count": 32, "dimension": 1, "known_noise_sd": 0.075, "noise_sd": 0.075, "normal_multiplier": 1.0, "radius": 0.4, "sweep": "noise", "tangent_multiplier": 0.0, "x": 0.075},
+    {"count": 32, "dimension": 1, "known_noise_sd": 0.11249999999999999, "noise_sd": 0.11249999999999999, "normal_multiplier": 1.0, "radius": 0.4, "sweep": "noise", "tangent_multiplier": 0.0, "x": 0.11249999999999999},
+    {"count": 32, "dimension": 1, "known_noise_sd": 0.15, "noise_sd": 0.15, "normal_multiplier": 1.0, "radius": 0.4, "sweep": "noise", "tangent_multiplier": 0.0, "x": 0.15}
+  ],
+  "model": {
+    "rank": 2,
+    "steps": 64
+  },
+  "fsm": {
+    "known_noise_sd": 0.075,
+    "ridge": 0.0001
+  },
+  "evaluation": {
+    "views": {"fixed": 0.32}
+  },
+  "panels": {
+    "noise": {"pilot": {"repeat": [0, 1], "x": [0, 0.075, 0.15]}, "where": {"sweep": "noise"}, "x": "noise_sd"},
+    "normal": {"pilot": {"repeat": [0, 1], "x": [0, 1, 2]}, "where": {"sweep": "normal"}, "x": "x"},
+    "tangent": {"pilot": {"repeat": [0, 1], "x": [0, 1, 2]}, "where": {"sweep": "tangent"}, "x": "x"}
+  }
+}

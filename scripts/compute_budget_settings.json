@@ -1,0 +1,43 @@
+{
+  "study": "ablations/compute_budget",
+  "dataset": "mnist",
+  "methods": ["fsm"],
+  "repeats": 5,
+  "queries": ["45293:rotation", "6957:rotation", "42941:rotation", "21105:rotation", "13065:rotation"],
+  "conditions": [
+    {"count": 10, "dimension": 1, "radius": 20, "sweep": "updates", "updates": 10, "x": 10},
+    {"count": 10, "dimension": 1, "radius": 20, "sweep": "updates", "updates": 20, "x": 20},
+    {"count": 10, "dimension": 1, "radius": 20, "sweep": "updates", "updates": 40, "x": 40},
+    {"count": 10, "dimension": 1, "radius": 20, "sweep": "updates", "updates": 80, "x": 80}
+  ],
+  "fsm": {
+    "datasets": 256,
+    "feature_floor": 0.02,
+    "learning_rate": 0.08,
+    "normal_multiplier": 0.1,
+    "ridge": 1.0,
+    "summary": "diagonal",
+    "updates": 150,
+    "width": 0.3
+  },
+  "evaluation": {
+    "curve_resolutions": [32, 64, 128, 256, 512, 1024, 2048, 4096],
+    "refine_flow": false,
+    "views": {"local": "acquisition"}
+  },
+  "statistics": {
+    "unit": "template_repeat"
+  },
+  "training": {
+    "architecture": "mnist",
+    "count": 2048,
+    "hidden_dim": 784,
+    "learning_rate": 0.002,
+    "target_noise": 0.0,
+    "updates": 6000,
+    "validation_count": 512
+  },
+  "panels": {
+    "updates": {"pilot": {"repeat": [0], "x": [10, 40]}, "where": {}, "x": "x"}
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "study": "illustrations/circle_neighborhood",
+  "dataset": "circle2d",
+  "illustration": true,
+  "methods": ["fsm", "local_pca"],
+  "repeats": 1,
+  "queries": ["circle"],
+  "noise_sd": 0.05,
+  "pool_size": 3000,
+  "conditions": [
+    {"count": 32, "dimension": 1, "radius": 0.2},
+    {"count": 32, "dimension": 1, "radius": 0.5},
+    {"count": 32, "dimension": 1, "radius": 1.0},
+    {"count": 32, "dimension": 1, "radius": 1.4}
+  ],
+  "model": {
+    "path": "data/circle2d/flow.pt",
+    "rank": 2,
+    "steps": 32
+  },
+  "fsm": {
+    "ridge": 0.01
+  },
+  "training": {
+    "batch_size": 1024,
+    "count": 5000,
+    "coupling": "global",
+    "ema_decay": 0.995,
+    "final_learning_rate": 5e-05,
+    "hidden_dim": 32,
+    "updates": 24000
+  },
+  "panels": {
+    "radius": {"pilot": {"radius": 0.2}, "where": {"count": 32}, "x": "radius"}
+  }
+}

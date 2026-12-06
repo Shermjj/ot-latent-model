@@ -1,0 +1,51 @@
+{
+  "study": "images/coil20",
+  "dataset": "coil20",
+  "queries": [0, 12, 24, 36, 48, 60],
+  "conditions": [
+    {"count": 4, "dimension": 1, "mmls_degree": 3, "radius": 20},
+    {"count": 4, "dimension": 1, "mmls_degree": 3, "radius": 30},
+    {"count": 4, "dimension": 1, "mmls_degree": 3, "radius": 40},
+    {"count": 4, "dimension": 1, "mmls_degree": 3, "radius": 50},
+    {"count": 4, "dimension": 1, "mmls_degree": 3, "radius": 60}
+  ],
+  "model": {
+    "grid": "cosine",
+    "path": "data/coil20/flow.pt",
+    "steps": 96
+  },
+  "fsm": {
+    "datasets": 256,
+    "feature_floor": 1e-06,
+    "learning_rate": 0.03,
+    "normal_multiplier": 0.1,
+    "ridge": 0.1,
+    "summary": "projected",
+    "updates": 160,
+    "width": 0.1
+  },
+  "baselines": {
+    "mmls_bandwidth": 5.0,
+    "mmls_degree": 3
+  },
+  "evaluation": {
+    "mmls_projection_starts": 16,
+    "projection_starts": 64,
+    "projection_updates": 100,
+    "refine_flow": false
+  },
+  "statistics": {
+    "unit": "template_repeat"
+  },
+  "training": {
+    "architecture": "pixel",
+    "center": true,
+    "hidden_dim": 384,
+    "learning_rate": 0.0003,
+    "updates": 5000,
+    "weight_decay": 1e-05
+  },
+  "panels": {
+    "radius": {"pilot": {"radius": [20, 40, 60], "repeat": [0, 1]}, "where": {}, "x": "radius"}
+  }
+}

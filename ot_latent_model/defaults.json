@@ -1,0 +1,101 @@
+{
+  "seed": 42,
+  "repeats": 10,
+  "methods": [
+    "fsm",
+    "local_pca",
+    "pullback_pca",
+    "jacobian_svd",
+    "mmls"
+  ],
+  "model": {
+    "rank": 16,
+    "steps": 128,
+    "dtype": "auto",
+    "grid": "linear"
+  },
+  "fsm": {
+    "updates": 200,
+    "datasets": 512,
+    "width": 0.15,
+    "ridge": 0.001,
+    "learning_rate": 0.05,
+    "final_learning_rate": 0.002,
+    "summary": "full",
+    "feature_floor": 1e-08,
+    "normal_multiplier": 1.0,
+    "tangent_multiplier": 0.0,
+    "initialization": "random",
+    "initial_cap": 1.0,
+    "known_noise_sd": null,
+    "initial_spread_multiplier": 1.0,
+    "save_updates": [],
+    "checkpoint_every": 10
+  },
+  "baselines": {
+    "pullback_rank": "full",
+    "mmls_degree": 2,
+    "mmls_bandwidth": 3.0,
+    "mmls_updates": 2000
+  },
+  "evaluation": {
+    "views": {
+      "fixed": 0.16,
+      "matched": "0.8r"
+    },
+    "relative_tolerance": 0.01,
+    "absolute_tolerance": 1e-05,
+    "curve_resolutions": [
+      32,
+      64,
+      128,
+      256,
+      512
+    ],
+    "surface_levels": [
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "surface_max_nodes": 4096,
+    "projection_starts": 3,
+    "mmls_projection_starts": null,
+    "projection_updates": 200,
+    "refine_flow": true,
+    "radius": 0.32,
+    "smoothing": 0.01875,
+    "likelihood_partitions": [
+      64,
+      65
+    ],
+    "likelihood_tolerance": 1e-06,
+    "likelihood_max_nodes": 262144,
+    "likelihood_extent": 12.0
+  },
+  "statistics": {
+    "unit": "repeat",
+    "interval": "student_t"
+  },
+  "training": {
+    "architecture": "mlp",
+    "hidden_dim": 128,
+    "count": 8192,
+    "validation_count": 2048,
+    "updates": 20000,
+    "batch_size": 128,
+    "learning_rate": 0.0015,
+    "final_learning_rate": 3e-05,
+    "ema_decay": 0.999,
+    "target_noise": 0.01,
+    "coupling": "minibatch",
+    "validation_batches": 8,
+    "center": false,
+    "weights": "ema",
+    "weight_decay": 0.0,
+    "checkpoints": [],
+    "save_every": 100,
+    "gradient_clip": 5.0
+  }
+}

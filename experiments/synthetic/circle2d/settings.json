@@ -1,0 +1,44 @@
+{
+  "study": "synthetic/circle2d",
+  "dataset": "circle2d",
+  "methods": ["fsm", "local_pca", "pullback_pca"],
+  "repeats": 20,
+  "queries": ["circle"],
+  "noise_sd": 0.05,
+  "pool_size": 3000,
+  "conditions": [
+    {"count": 8, "dimension": 1, "radius": 0.4},
+    {"count": 16, "dimension": 1, "radius": 0.4},
+    {"count": 32, "dimension": 1, "radius": 0.4},
+    {"count": 64, "dimension": 1, "radius": 0.4},
+    {"count": 128, "dimension": 1, "radius": 0.4},
+    {"count": 32, "dimension": 1, "radius": 0.2},
+    {"count": 32, "dimension": 1, "radius": 0.6},
+    {"count": 32, "dimension": 1, "radius": 0.8},
+    {"count": 32, "dimension": 1, "radius": 1.0}
+  ],
+  "model": {
+    "path": "data/circle2d/flow.pt",
+    "rank": 2,
+    "steps": 32
+  },
+  "fsm": {
+    "ridge": 0.01
+  },
+  "evaluation": {
+    "curve_resolutions": [32, 64, 128, 256, 512, 1024, 2048, 4096, 8192, 16384]
+  },
+  "training": {
+    "batch_size": 1024,
+    "count": 5000,
+    "coupling": "global",
+    "ema_decay": 0.995,
+    "final_learning_rate": 5e-05,
+    "hidden_dim": 32,
+    "updates": 24000
+  },
+  "panels": {
+    "count": {"pilot": {"count": [8, 32, 128], "repeat": [0, 1, 2]}, "where": {"radius": 0.4}, "x": "count"},
+    "radius": {"pilot": {"radius": [0.2, 0.4, 0.8], "repeat": [0, 1, 2]}, "where": {"count": 32}, "x": "radius"}
+  }
+}

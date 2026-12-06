@@ -1,0 +1,28 @@
+{
+  "study": "ablations/likelihood",
+  "dataset": "curves",
+  "mode": "likelihood",
+  "methods": ["fsm"],
+  "repeats": 5,
+  "queries": ["wavy_ring_r2"],
+  "noise_sd": 0.075,
+  "conditions": [
+    {"count": 32, "dimension": 1, "radius": 0.4, "sweep": "trajectory"}
+  ],
+  "model": {
+    "rank": 2,
+    "steps": 64
+  },
+  "fsm": {
+    "known_noise_sd": 0.075,
+    "ridge": 0.0001,
+    "save_updates": [0, 20, 40, 60, 80, 100, 120, 140, 160, 180, 200]
+  },
+  "evaluation": {
+    "refine_flow": false,
+    "views": {"fixed": 0.32}
+  },
+  "panels": {
+    "trajectory": {"pilot": {"repeat": [0, 1]}, "where": {}, "x": "update"}
+  }
+}

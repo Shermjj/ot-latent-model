@@ -1,0 +1,28 @@
+{
+  "study": "synthetic/curves",
+  "dataset": "curves",
+  "queries": ["circle_r3", "wavy_ring_r2", "sphere_great_circle", "torus_coordinate", "torus_mixed_12"],
+  "noise_sd": 0.075,
+  "conditions": [
+    {"count": 8, "dimension": 1, "mmls_degree": 2, "radius": 0.4},
+    {"count": 16, "dimension": 1, "mmls_degree": 2, "radius": 0.4},
+    {"count": 32, "dimension": 1, "mmls_degree": 2, "radius": 0.4},
+    {"count": 64, "dimension": 1, "mmls_degree": 2, "radius": 0.4},
+    {"count": 128, "dimension": 1, "mmls_degree": 2, "radius": 0.4},
+    {"count": 32, "dimension": 1, "mmls_degree": 2, "radius": 0.2},
+    {"count": 32, "dimension": 1, "mmls_degree": 2, "radius": 0.3},
+    {"count": 32, "dimension": 1, "mmls_degree": 2, "radius": 0.6},
+    {"count": 32, "dimension": 1, "mmls_degree": 2, "radius": 0.8}
+  ],
+  "model": {
+    "rank": 6,
+    "steps": 64
+  },
+  "fsm": {
+    "ridge": 0.0001
+  },
+  "panels": {
+    "count": {"pilot": {"count": [8, 32, 128], "repeat": [0, 1]}, "where": {"radius": 0.4}, "x": "count"},
+    "radius": {"pilot": {"radius": [0.2, 0.4, 0.8], "repeat": [0, 1]}, "where": {"count": 32}, "x": "radius"}
+  }
+}

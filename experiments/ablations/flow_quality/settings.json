@@ -1,0 +1,35 @@
+{
+  "study": "ablations/flow_quality",
+  "dataset": "curves",
+  "mode": "benchmark",
+  "methods": ["fsm"],
+  "repeats": 1,
+  "queries": ["wavy_ring_r2"],
+  "noise_sd": 0.075,
+  "conditions": [
+    {"count": 32, "dimension": 1, "observation_repeat": 0, "radius": 0.4}
+  ],
+  "grid": {"checkpoint": [1000, 5000, 10000, 15000, 20000], "training_seed": [20260922, 20260923, 20260924, 20260925, 20260926, 20260927, 20260928, 20260929, 20260930, 20260931]},
+  "model": {
+    "rank": 2,
+    "steps": 64
+  },
+  "fsm": {
+    "known_noise_sd": 0.075,
+    "ridge": 0.0001
+  },
+  "evaluation": {
+    "views": {"fixed": 0.32}
+  },
+  "statistics": {
+    "interval": "iqr",
+    "unit": "training_seed"
+  },
+  "training": {
+    "checkpoints": [1000, 5000, 10000, 15000, 20000],
+    "weights": "raw"
+  },
+  "panels": {
+    "checkpoint": {"pilot": {"training_seed": [20260922, 20260923]}, "where": {}, "x": "checkpoint"}
+  }
+}

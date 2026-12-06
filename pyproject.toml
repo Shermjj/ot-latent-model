@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ot-latent-model"
+version = "1.0.0"
+description = "Local manifold identification with latent linear models and OT flows"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = ["numpy==2.2.6", "scipy==1.16.2", "pandas==2.3.3", "torch==2.8.0", "matplotlib==3.10.7"]
+
+[project.optional-dependencies]
+test = ["pytest>=8,<9"]
+
+[project.scripts]
+ot-latent-model = "ot_latent_model.__main__:main"
+
+[tool.setuptools]
+packages = ["ot_latent_model"]
+
+[tool.setuptools.package-data]
+ot_latent_model = ["*.json"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+
+[tool.ruff]
+line-length = 120

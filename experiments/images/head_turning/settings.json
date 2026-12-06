@@ -1,0 +1,53 @@
+{
+  "study": "images/head_turning",
+  "dataset": "head_turning",
+  "queries": [590, 872, 771, 404, 753, 663],
+  "conditions": [
+    {"count": 5, "dimension": 2, "family": "count_dimension", "mmls_degree": 1, "radius": 1.0},
+    {"count": 10, "dimension": 2, "family": "count_dimension", "mmls_degree": 3, "radius": 1.0},
+    {"count": 20, "dimension": 2, "family": "count_dimension", "mmls_degree": 3, "radius": 1.0},
+    {"count": 40, "dimension": 2, "family": "count_dimension", "mmls_degree": 3, "radius": 1.0},
+    {"count": 50, "dimension": 2, "family": "count_dimension", "mmls_degree": 3, "radius": 1.0},
+    {"count": 20, "dimension": 1, "family": "count_dimension", "mmls_degree": 3, "radius": 1.0},
+    {"count": 20, "dimension": 3, "family": "count_dimension", "mmls_degree": 3, "radius": 1.0},
+    {"count": 20, "dimension": 4, "family": "count_dimension", "mmls_degree": 2, "radius": 1.0},
+    {"count": 20, "dimension": 5, "family": "count_dimension", "mmls_degree": 1, "radius": 1.0}
+  ],
+  "model": {
+    "grid": "cosine",
+    "path": "data/head_turning/flow.pt",
+    "steps": 192
+  },
+  "fsm": {
+    "datasets": 256,
+    "normal_multiplier": 0.1,
+    "ridge": 0.1,
+    "summary": "projected",
+    "updates": 80,
+    "width": 0.2
+  },
+  "baselines": {
+    "mmls_bandwidth": 0.75,
+    "mmls_degree": 3
+  },
+  "evaluation": {
+    "projection_starts": 8,
+    "projection_updates": 100,
+    "refine_flow": false
+  },
+  "statistics": {
+    "unit": "template_repeat"
+  },
+  "training": {
+    "architecture": "pixel",
+    "center": true,
+    "hidden_dim": 192,
+    "learning_rate": 0.0003,
+    "updates": 7500,
+    "weight_decay": 1e-05
+  },
+  "panels": {
+    "count": {"pilot": {"count": [5, 50], "query_id": ["590", "872"], "repeat": [0, 1]}, "where": {"dimension": 2, "family": "count_dimension"}, "x": "count"},
+    "dimension": {"pilot": {"dimension": [1, 2, 5], "query_id": ["590", "872"], "repeat": [0, 1]}, "where": {"count": 20, "family": "count_dimension"}, "x": "dimension"}
+  }
+}

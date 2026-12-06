@@ -1,0 +1,24 @@
+{
+  "study": "illustrations/double_ring",
+  "dataset": "double_ring",
+  "mode": "illustration",
+  "illustration": true,
+  "methods": [],
+  "repeats": 1,
+  "queries": ["rings"],
+  "noise_sd": 0.03,
+  "conditions": [
+    {"count": 5000, "dimension": 1, "radius": 0.4}
+  ],
+  "model": {
+    "path": "data/double_ring/flow.pt",
+    "rank": 2,
+    "steps": 64
+  },
+  "training": {
+    "count": 5000,
+    "coupling": "global",
+    "hidden_dim": 32,
+    "updates": 10000
+  }
+}

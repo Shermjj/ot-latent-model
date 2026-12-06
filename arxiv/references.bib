@@ -1,0 +1,556 @@
+% =====================================================================
+% References for: Local Manifold Identification with OT Flows
+% ====================================================================
+
+% --- Manifold Hypothesis ---
+
+@article{bengio2013representation,
+  title={Representation learning: A review and new perspectives},
+  author={Bengio, Yoshua and Courville, Aaron and Vincent, Pascal},
+  journal={IEEE Transactions on Pattern Analysis and Machine Intelligence},
+  volume={35},
+  number={8},
+  pages={1798--1828},
+  year={2013},
+  publisher={IEEE}
+}
+
+@article{fefferman2016testing,
+  title={Testing the manifold hypothesis},
+  author={Fefferman, Charles and Mitter, Sanjoy and Narayanan, Hariharan},
+  journal={Journal of the American Mathematical Society},
+  volume={29},
+  number={4},
+  pages={983--1049},
+  year={2016}
+}
+
+@inproceedings{pope2021intrinsic,
+  title={The intrinsic dimension of images and its impact on learning},
+  author={Pope, Phil and Zhu, Chen and Abdelkader, Ahmed and Goldblum, Micah and Goldstein, Tom},
+  booktitle={International Conference on Learning Representations},
+  year={2021}
+}
+
+% --- Curse of Dimensionality / Intrinsic-Dimension Sample Complexity ---
+
+@inproceedings{narayanan2010sample,
+  title={Sample complexity of testing the manifold hypothesis},
+  author={Narayanan, Hariharan and Mitter, Sanjoy},
+  booktitle={Advances in Neural Information Processing Systems},
+  volume={23},
+  year={2010}
+}
+
+@inproceedings{ozakin2009submanifold,
+  title={Submanifold density estimation},
+  author={Ozakin, Arkadas and Gray, Alexander G},
+  booktitle={Advances in Neural Information Processing Systems},
+  volume={22},
+  year={2009}
+}
+
+% --- Local Manifold Structure Estimation ---
+@inproceedings{kamkari2024geometric,
+  title={A geometric view of data complexity: Efficient local intrinsic dimension estimation with diffusion models},
+  author={Kamkari, Hamidreza and Ross, Brendan Leigh and Hosseinzadeh, Rasa and Cresswell, Jesse C and Loaiza-Ganem, Gabriel},
+  booktitle={Advances in Neural Information Processing Systems},
+  volume={37},
+  pages={38307--38354},
+  year={2024}
+}
+
+@inproceedings{stanczuk2024diffusion,
+  title     = {Diffusion Models Encode the Intrinsic Dimension of Data Manifolds},
+  author    = {Stanczuk, Jan Pawel and Batzolis, Georgios and Deveney, Teo and Sch{\"o}nlieb, Carola-Bibiane},
+  booktitle = {Proceedings of the 41st International Conference on Machine Learning},
+  series    = {Proceedings of Machine Learning Research},
+  volume    = {235},
+  pages     = {46412--46440},
+  year      = {2024},
+  publisher = {PMLR},
+  url       = {https://proceedings.mlr.press/v235/stanczuk24a.html},
+}
+
+@article{loaiza2024deep,
+  title    = {Deep Generative Models through the Lens of the Manifold Hypothesis: A Survey and New Connections},
+  author   = {Loaiza-Ganem, Gabriel and Ross, Brendan Leigh and Hosseinzadeh, Rasa and Caterini, Anthony L. and Cresswell, Jesse C.},
+  journal  = {Transactions on Machine Learning Research},
+  year     = {2024},
+  url      = {https://openreview.net/forum?id=a90WpmSi0I},
+}
+
+@article{kambhatla1997dimension,
+  title   = {Dimension Reduction by Local Principal Component Analysis},
+  author  = {Kambhatla, Nandakishore and Leen, Todd K.},
+  journal = {Neural Computation},
+  volume  = {9},
+  number  = {7},
+  pages   = {1493--1516},
+  year    = {1997},
+  publisher = {MIT Press},
+  doi     = {10.1162/neco.1997.9.7.1493},
+}
+
+@article{singer2012vector,
+  title   = {Vector Diffusion Maps and the Connection {L}aplacian},
+  author  = {Singer, Amit and Wu, Hau-Tieng},
+  journal = {Communications on Pure and Applied Mathematics},
+  volume  = {65},
+  number  = {8},
+  pages   = {1067--1144},
+  year    = {2012},
+  publisher = {Wiley},
+  doi     = {10.1002/cpa.21395},
+}
+
+@article{tyagi2013tangent,
+  title   = {Tangent Space Estimation for Smooth Embeddings of {R}iemannian Manifolds},
+  author  = {Tyagi, Hemant and Vural, Elif and Frossard, Pascal},
+  journal = {Information and Inference: A Journal of the IMA},
+  volume  = {2},
+  number  = {1},
+  pages   = {69--114},
+  year    = {2013},
+  publisher = {Oxford University Press},
+  doi     = {10.1093/imaiai/iat003},
+}
+
+@article{aamari2019nonasymptotic,
+  title   = {Nonasymptotic Rates for Manifold, Tangent Space and Curvature Estimation},
+  author  = {Aamari, Eddie and Levrard, Cl{\'e}ment},
+  journal = {The Annals of Statistics},
+  volume  = {47},
+  number  = {1},
+  pages   = {177--204},
+  year    = {2019},
+  doi     = {10.1214/18-AOS1685},
+}
+
+@article{aizenbud2021nonparametric,
+  title   = {Non-Parametric Estimation of Manifolds from Noisy Data},
+  author  = {Aizenbud, Yariv and Sober, Barak},
+  journal = {arXiv preprint arXiv:2105.04754},
+  year    = {2021},
+  url     = {https://arxiv.org/abs/2105.04754},
+}
+
+@article{psenka2024representation,
+  title   = {Representation Learning via Manifold Flattening and Reconstruction},
+  author  = {Psenka, Michael and Pai, Druv and Raman, Vishal and Sastry, Shankar S. and Ma, Yi},
+  journal = {Journal of Machine Learning Research},
+  volume  = {25},
+  number  = {132},
+  pages   = {1--47},
+  year    = {2024},
+}
+
+
+@book{lee2018riemannian,
+  title={Introduction to Riemannian Manifolds},
+  author={Lee, John M},
+  edition={2nd},
+  year={2018},
+  publisher={Springer}
+}
+
+% --- Optimal Transport ---
+
+@article{brenier1991polar,
+  title={Polar factorization and monotone rearrangement of vector-valued functions},
+  author={Brenier, Yann},
+  journal={Communications on Pure and Applied Mathematics},
+  volume={44},
+  number={4},
+  pages={375--417},
+  year={1991},
+  publisher={Wiley}
+}
+
+@article{caffarelli1992regularity,
+  title={The regularity of mappings with a convex potential},
+  author={Caffarelli, Luis A},
+  journal={Journal of the American Mathematical Society},
+  volume={5},
+  number={1},
+  pages={99--104},
+  year={1992}
+}
+
+@article{cordero2019regularity,
+  title={Regularity of monotone transport maps between unbounded domains},
+  author={Cordero-Erausquin, Dario and Figalli, Alessio},
+  journal={Discrete and Continuous Dynamical Systems},
+  volume={39},
+  number={12},
+  pages={7101--7112},
+  year={2019},
+  doi={10.3934/dcds.2019297}
+}
+
+@inproceedings{cuturi2013sinkhorn,
+  title={Sinkhorn distances: Lightspeed computation of optimal transport},
+  author={Cuturi, Marco},
+  booktitle={Advances in Neural Information Processing Systems},
+  volume={26},
+  year={2013}
+}
+
+@inproceedings{makkuva2020optimal,
+  title={Optimal transport mapping via input convex neural networks},
+  author={Makkuva, Ashok Vardhan and Taghvaei, Amirhossein and Oh, Sewoong and Lee, Jason},
+  booktitle={International Conference on Machine Learning},
+  pages={6672--6681},
+  year={2020},
+  organization={PMLR}
+}
+
+@inproceedings{amos2017input,
+  title={Input convex neural networks},
+  author={Amos, Brandon and Xu, Lei and Kolter, J Zico},
+  booktitle={International Conference on Machine Learning},
+  pages={146--155},
+  year={2017},
+  organization={PMLR}
+}
+
+@article{gu2016variational,
+  title={Variational principles for {M}inkowski type problems, discrete optimal transport, and discrete {M}onge--{A}mp{\`e}re equations},
+  author={Gu, Xianfeng and Luo, Feng and Sun, Jian and Yau, Shing-Tung},
+  journal={Asian Journal of Mathematics},
+  volume={20},
+  number={2},
+  pages={383--398},
+  year={2016}
+}
+
+@inproceedings{arjovsky2017wasserstein,
+  title={{W}asserstein generative adversarial networks},
+  author={Arjovsky, Martin and Chintala, Soumith and Bottou, L{\'e}on},
+  booktitle={International Conference on Machine Learning},
+  pages={214--223},
+  year={2017},
+  organization={PMLR}
+}
+
+% --- Flow Matching ---
+
+@inproceedings{lipman2022flow,
+  title={Flow matching for generative modeling},
+  author={Lipman, Yaron and Chen, Ricky TQ and Ben-Hamu, Heli and Nickel, Maximilian and Le, Matt},
+  booktitle={International Conference on Learning Representations},
+  year={2023}
+}
+
+@article{tong2024improving,
+  title={Improving and generalizing flow-based generative models with minibatch optimal transport},
+  author={Tong, Alexander and Fatras, Kilian and Malkin, Nikolay and Huguet, Guillaume and Zhang, Yanlei and Rector-Brooks, Jarrid and Wolf, Guy and Bengio, Yoshua},
+  journal={Transactions on Machine Learning Research},
+  year={2024}
+}
+
+% --- Simulation-Based Inference ---
+
+@article{cranmer2020frontier,
+  title={The frontier of simulation-based inference},
+  author={Cranmer, Kyle and Brehmer, Johann and Louppe, Gilles},
+  journal={Proceedings of the National Academy of Sciences},
+  volume={117},
+  number={48},
+  pages={30055--30062},
+  year={2020}
+}
+
+@inproceedings{papamakarios2016fast,
+  title={Fast $\varepsilon$-free inference of simulation models with {B}ayesian conditional density estimation},
+  author={Papamakarios, George and Murray, Iain},
+  booktitle={Advances in Neural Information Processing Systems},
+  volume={29},
+  year={2016}
+}
+
+@inproceedings{greenberg2019automatic,
+  title={Automatic posterior transformation for likelihood-free inference},
+  author={Greenberg, David and Nonnenmacher, Marcel and Macke, Jakob},
+  booktitle={International Conference on Machine Learning},
+  pages={2404--2414},
+  year={2019},
+  organization={PMLR}
+}
+
+@inproceedings{papamakarios2019sequential,
+  title={Sequential neural likelihood: Fast likelihood-free inference with autoregressive flows},
+  author={Papamakarios, George and Sterratt, David and Murray, Iain},
+  booktitle={International Conference on Artificial Intelligence and Statistics},
+  pages={837--848},
+  year={2019},
+  organization={PMLR}
+}
+
+@inproceedings{hermans2020likelihood,
+  title={Likelihood-free {MCMC} with amortized approximate ratio estimators},
+  author={Hermans, Joeri and Begy, Volodimir and Louppe, Gilles},
+  booktitle={International Conference on Machine Learning},
+  pages={4239--4248},
+  year={2020},
+  organization={PMLR}
+}
+
+% --- Score Matching ---
+
+@article{vincent2011connection,
+  title={A connection between score matching and denoising autoencoders},
+  author={Vincent, Pascal},
+  journal={Neural Computation},
+  volume={23},
+  number={7},
+  pages={1661--1674},
+  year={2011}
+}
+
+@article{hyvarinen2005estimation,
+  title={Estimation of non-normalized statistical models by score matching},
+  author={Hyv{\"a}rinen, Aapo},
+  journal={Journal of Machine Learning Research},
+  volume={6},
+  pages={695--709},
+  year={2005}
+}
+
+% --- Score-Based SBI ---
+
+@inproceedings{sharrock2024sequential,
+  title={Sequential neural score estimation: Likelihood-free inference with conditional score based diffusion models},
+  author={Sharrock, Louis and Simons, Jack and Liu, Song and Beaumont, Mark},
+  booktitle={International Conference on Machine Learning},
+  pages={44565--44602},
+  year={2024},
+  organization={PMLR}
+}
+
+@inproceedings{khoo2025direct,
+  title={Direct {F}isher score estimation for likelihood maximization},
+  author={Khoo, Sherman and Wang, Yakun and Liu, Song and Beaumont, Mark},
+  booktitle={Advances in Neural Information Processing Systems},
+  volume={38},
+  pages={87571--87604},
+  year={2025}
+}
+
+@inproceedings{sui2025fisher,
+  title={Fisher score matching for simulation-based forecasting and inference},
+  author={Sui, Ce and Pandey, Shivam and Wandelt, Benjamin D},
+  booktitle={ML4Astro Workshop, International Conference on Machine Learning},
+  year={2025}
+}
+
+@inproceedings{geffner2023compositional,
+  title={Compositional score modeling for simulation-based inference},
+  author={Geffner, Tomas and Papamakarios, George and Mnih, Andriy},
+  booktitle={International Conference on Machine Learning},
+  pages={11098--11116},
+  year={2023},
+  organization={PMLR}
+}
+
+@InProceedings{jiang2026likelihood,
+  title = 	 { Likelihood-Free Inference via Structured Score Matching },
+  author =       {Jiang, Haoyu and Wang, Yuexi and Yang, Yun},
+  booktitle = 	 {Proceedings of The 29th International Conference on Artificial Intelligence and Statistics},
+  pages = 	 {1567--1575},
+  year = 	 {2026},
+  volume = 	 {300},
+  series = 	 {Proceedings of Machine Learning Research},
+  month = 	 {02--05 May},
+  publisher =    {PMLR},
+}
+
+@article{robbins1951stochastic,
+  title={A stochastic approximation method},
+  author={Robbins, Herbert and Monro, Sutton},
+  journal={The Annals of Mathematical Statistics},
+  volume={22},
+  number={3},
+  pages={400--407},
+  year={1951}
+}
+
+@inproceedings{
+loshchilov2017decoupled,
+title={Decoupled Weight Decay Regularization},
+author={Ilya Loshchilov and Frank Hutter},
+booktitle={International Conference on Learning Representations},
+year={2019},
+url={https://openreview.net/forum?id=Bkg6RiCqY7},
+}
+
+@inproceedings{kingma2015adam,
+  title={Adam: A method for stochastic optimization},
+  author={Kingma, Diederik P and Ba, Jimmy},
+  booktitle={International Conference on Learning Representations},
+  year={2015}
+}
+
+@article{bonnabel2013stochastic,
+  title={Stochastic gradient descent on {R}iemannian manifolds},
+  author={Bonnabel, Silvere},
+  journal={IEEE Transactions on Automatic Control},
+  volume={58},
+  number={9},
+  pages={2217--2229},
+  year={2013},
+  publisher={IEEE}
+}
+% --- Classical Latent Variable Models ---
+
+@article{tipping1999probabilistic,
+  title={Probabilistic principal component analysis},
+  author={Tipping, Michael E and Bishop, Christopher M},
+  journal={Journal of the Royal Statistical Society: Series B},
+  volume={61},
+  number={3},
+  pages={611--622},
+  year={1999}
+}
+
+@inproceedings{lawrence2004gaussian,
+  title={{G}aussian process latent variable models for visualisation of high dimensional data},
+  author={Lawrence, Neil D},
+  booktitle={Advances in Neural Information Processing Systems},
+  volume={16},
+  year={2004}
+}
+
+% --- Differential Geometry / Manifolds ---
+
+@book{lee2013smooth,
+  title={Introduction to Smooth Manifolds},
+  author={Lee, John M},
+  edition={2nd},
+  year={2013},
+  publisher={Springer}
+}
+
+% --- Fukumizu et al. ---
+
+@inproceedings{fukumizu2026flow,
+  title={Flow Matching from Viewpoint of Proximal Operators},
+  author={Fukumizu, Kenji and Huang, Wei and Bao, Han and Xu, Shuntuo and Chandramoorthy, Nisha},
+  booktitle={Advances in Neural Information Processing Systems},
+  year={2026}
+}
+
+@inproceedings{ho2020denoising,
+  title={Denoising diffusion probabilistic models},
+  author={Ho, Jonathan and Jain, Ajay and Abbeel, Pieter},
+  booktitle={Advances in Neural Information Processing Systems},
+  volume={33},
+  pages={6840--6851},
+  year={2020}
+}
+
+@inproceedings{song2021scorebased,
+  title={Score-based generative modeling through stochastic differential equations},
+  author={Song, Yang and Sohl-Dickstein, Jascha and Kingma, Diederik P and Kumar, Abhishek and Ermon, Stefano and Poole, Ben},
+  booktitle={International Conference on Learning Representations},
+  year={2021}
+}
+
+@inproceedings{
+liu_flow_2022,
+title={Flow Straight and Fast: Learning to Generate and Transfer Data with Rectified Flow},
+author={Xingchao Liu and Chengyue Gong and Qiang Liu},
+booktitle={International Conference on Learning Representations},
+year={2023},
+url={https://openreview.net/forum?id=XVjTT1nw5z}
+}
+
+
+
+%--- datasets
+
+@misc{mnist1998uci,
+  author = {LeCun, Yann and Cortes, Corinna and Burges, Christopher J. C.},
+  title = {{MNIST Database of Handwritten Digits}},
+  year = {1998},
+  publisher = {UCI Machine Learning Repository},
+  doi = {10.24432/C53K8Q}
+}
+
+
+@article{roweis2000nonlinear,
+  title={Nonlinear dimensionality reduction by locally linear embedding},
+  author={Roweis, Sam T and Saul, Lawrence K},
+  journal={Science},
+  volume={290},
+  number={5500},
+  pages={2323--2326},
+  year={2000},
+  publisher={American Association for the Advancement of Science}
+}
+
+@inproceedings{happy2012video,
+  title={A video database of human faces under near infra-red illumination for human computer interaction applications},
+  author={Happy, SL and Dasgupta, Anirban and George, Anjith and Routray, Aurobinda},
+  booktitle={2012 4th International Conference on Intelligent Human Computer Interaction (IHCI)},
+  pages={1--4},
+  year={2012},
+  organization={IEEE}
+}
+
+@article{yao2025manifold,
+  title={Manifold fitting under unbounded noise},
+  author={Yao, Zhigang and Xia, Yuqing},
+  journal={Journal of Machine Learning Research},
+  volume={26},
+  number={45},
+  pages={1--55},
+  year={2025}
+}
+
+@techreport{CAVE_0188,
+author = {S.A. Nene and S.K. Nayar and H. Murase},
+title = {{C}olumbia {O}bject {I}mage {L}ibrary ({C}{O}{I}{L}-20)},
+institution = {Department of Computer Science, Columbia University},
+number = {CUCS-005-96},
+month = {Feb},
+year = {1996}
+}
+
+%---- related works
+@inproceedings{brehmer2020flows,
+  title={Flows for simultaneous manifold learning and density estimation},
+  author={Brehmer, Johann and Cranmer, Kyle},
+  booktitle={Advances in Neural Information Processing Systems},
+  volume={33},
+  pages={442--453},
+  year={2020}
+}
+
+@inproceedings{caterini2021rectangular,
+  title={Rectangular flows for manifold learning},
+  author={Caterini, Anthony L and Loaiza-Ganem, Gabriel and Pleiss, Geoff and Cunningham, John P},
+  booktitle={Advances in Neural Information Processing Systems},
+  volume={34},
+  pages={30228--30241},
+  year={2021}
+}
+
+@inproceedings{kharitenko2026landing,
+  title={Landing with the score: {R}iemannian optimization through denoising},
+  author={Kharitenko, Andrey and Shen, Zebang and De Santi, Riccardo and He, Niao and D{\"o}rfler, Florian},
+  booktitle={International Conference on Learning Representations},
+  pages={129064--129104},
+  year={2026}
+}
+
+@article{sober2020manifold,
+  title={Manifold Approximation by Moving Least-Squares Projection ({MMLS})},
+  author={Sober, Barak and Levin, David},
+  journal={Constructive Approximation},
+  volume={52},
+  number={3},
+  pages={433--478},
+  year={2020},
+  publisher={Springer}
+}

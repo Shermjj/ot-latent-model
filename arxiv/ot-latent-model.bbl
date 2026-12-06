@@ -1,0 +1,230 @@
+\begin{thebibliography}{43}
+\providecommand{\natexlab}[1]{#1}
+\providecommand{\url}[1]{\texttt{#1}}
+\expandafter\ifx\csname urlstyle\endcsname\relax
+  \providecommand{\doi}[1]{doi: #1}\else
+  \providecommand{\doi}{doi: \begingroup \urlstyle{rm}\Url}\fi
+
+\bibitem[Aamari and Levrard(2019)]{aamari2019nonasymptotic}
+Eddie Aamari and Cl{\'e}ment Levrard.
+\newblock Nonasymptotic rates for manifold, tangent space and curvature estimation.
+\newblock \emph{The Annals of Statistics}, 47\penalty0 (1):\penalty0 177--204, 2019.
+\newblock \doi{10.1214/18-AOS1685}.
+
+\bibitem[Amos et~al.(2017)Amos, Xu, and Kolter]{amos2017input}
+Brandon Amos, Lei Xu, and J~Zico Kolter.
+\newblock Input convex neural networks.
+\newblock In \emph{International Conference on Machine Learning}, pages 146--155. PMLR, 2017.
+
+\bibitem[Brehmer and Cranmer(2020)]{brehmer2020flows}
+Johann Brehmer and Kyle Cranmer.
+\newblock Flows for simultaneous manifold learning and density estimation.
+\newblock In \emph{Advances in Neural Information Processing Systems}, volume~33, pages 442--453, 2020.
+
+\bibitem[Brenier(1991)]{brenier1991polar}
+Yann Brenier.
+\newblock Polar factorization and monotone rearrangement of vector-valued functions.
+\newblock \emph{Communications on Pure and Applied Mathematics}, 44\penalty0 (4):\penalty0 375--417, 1991.
+
+\bibitem[Caterini et~al.(2021)Caterini, Loaiza-Ganem, Pleiss, and Cunningham]{caterini2021rectangular}
+Anthony~L Caterini, Gabriel Loaiza-Ganem, Geoff Pleiss, and John~P Cunningham.
+\newblock Rectangular flows for manifold learning.
+\newblock In \emph{Advances in Neural Information Processing Systems}, volume~34, pages 30228--30241, 2021.
+
+\bibitem[Cordero-Erausquin and Figalli(2019)]{cordero2019regularity}
+Dario Cordero-Erausquin and Alessio Figalli.
+\newblock Regularity of monotone transport maps between unbounded domains.
+\newblock \emph{Discrete and Continuous Dynamical Systems}, 39\penalty0 (12):\penalty0 7101--7112, 2019.
+\newblock \doi{10.3934/dcds.2019297}.
+
+\bibitem[Cranmer et~al.(2020)Cranmer, Brehmer, and Louppe]{cranmer2020frontier}
+Kyle Cranmer, Johann Brehmer, and Gilles Louppe.
+\newblock The frontier of simulation-based inference.
+\newblock \emph{Proceedings of the National Academy of Sciences}, 117\penalty0 (48):\penalty0 30055--30062, 2020.
+
+\bibitem[Cuturi(2013)]{cuturi2013sinkhorn}
+Marco Cuturi.
+\newblock Sinkhorn distances: Lightspeed computation of optimal transport.
+\newblock In \emph{Advances in Neural Information Processing Systems}, volume~26, 2013.
+
+\bibitem[Fefferman et~al.(2016)Fefferman, Mitter, and Narayanan]{fefferman2016testing}
+Charles Fefferman, Sanjoy Mitter, and Hariharan Narayanan.
+\newblock Testing the manifold hypothesis.
+\newblock \emph{Journal of the American Mathematical Society}, 29\penalty0 (4):\penalty0 983--1049, 2016.
+
+\bibitem[Fukumizu et~al.(2026)Fukumizu, Huang, Bao, Xu, and Chandramoorthy]{fukumizu2026flow}
+Kenji Fukumizu, Wei Huang, Han Bao, Shuntuo Xu, and Nisha Chandramoorthy.
+\newblock Flow matching from viewpoint of proximal operators.
+\newblock In \emph{Advances in Neural Information Processing Systems}, 2026.
+
+\bibitem[Geffner et~al.(2023)Geffner, Papamakarios, and Mnih]{geffner2023compositional}
+Tomas Geffner, George Papamakarios, and Andriy Mnih.
+\newblock Compositional score modeling for simulation-based inference.
+\newblock In \emph{International Conference on Machine Learning}, pages 11098--11116. PMLR, 2023.
+
+\bibitem[Gu et~al.(2016)Gu, Luo, Sun, and Yau]{gu2016variational}
+Xianfeng Gu, Feng Luo, Jian Sun, and Shing-Tung Yau.
+\newblock Variational principles for {M}inkowski type problems, discrete optimal transport, and discrete {M}onge--{A}mp{\`e}re equations.
+\newblock \emph{Asian Journal of Mathematics}, 20\penalty0 (2):\penalty0 383--398, 2016.
+
+\bibitem[Happy et~al.(2012)Happy, Dasgupta, George, and Routray]{happy2012video}
+SL~Happy, Anirban Dasgupta, Anjith George, and Aurobinda Routray.
+\newblock A video database of human faces under near infra-red illumination for human computer interaction applications.
+\newblock In \emph{2012 4th International Conference on Intelligent Human Computer Interaction (IHCI)}, pages 1--4. IEEE, 2012.
+
+\bibitem[Ho et~al.(2020)Ho, Jain, and Abbeel]{ho2020denoising}
+Jonathan Ho, Ajay Jain, and Pieter Abbeel.
+\newblock Denoising diffusion probabilistic models.
+\newblock In \emph{Advances in Neural Information Processing Systems}, volume~33, pages 6840--6851, 2020.
+
+\bibitem[Jiang et~al.(2026)Jiang, Wang, and Yang]{jiang2026likelihood}
+Haoyu Jiang, Yuexi Wang, and Yun Yang.
+\newblock Likelihood-free inference via structured score matching.
+\newblock In \emph{Proceedings of The 29th International Conference on Artificial Intelligence and Statistics}, volume 300 of \emph{Proceedings of Machine Learning Research}, pages 1567--1575. PMLR, 02--05 May 2026.
+
+\bibitem[Kambhatla and Leen(1997)]{kambhatla1997dimension}
+Nandakishore Kambhatla and Todd~K. Leen.
+\newblock Dimension reduction by local principal component analysis.
+\newblock \emph{Neural Computation}, 9\penalty0 (7):\penalty0 1493--1516, 1997.
+\newblock \doi{10.1162/neco.1997.9.7.1493}.
+
+\bibitem[Kamkari et~al.(2024)Kamkari, Ross, Hosseinzadeh, Cresswell, and Loaiza-Ganem]{kamkari2024geometric}
+Hamidreza Kamkari, Brendan~Leigh Ross, Rasa Hosseinzadeh, Jesse~C Cresswell, and Gabriel Loaiza-Ganem.
+\newblock A geometric view of data complexity: Efficient local intrinsic dimension estimation with diffusion models.
+\newblock In \emph{Advances in Neural Information Processing Systems}, volume~37, pages 38307--38354, 2024.
+
+\bibitem[Kharitenko et~al.(2026)Kharitenko, Shen, De~Santi, He, and D{\"o}rfler]{kharitenko2026landing}
+Andrey Kharitenko, Zebang Shen, Riccardo De~Santi, Niao He, and Florian D{\"o}rfler.
+\newblock Landing with the score: {R}iemannian optimization through denoising.
+\newblock In \emph{International Conference on Learning Representations}, pages 129064--129104, 2026.
+
+\bibitem[Khoo et~al.(2025)Khoo, Wang, Liu, and Beaumont]{khoo2025direct}
+Sherman Khoo, Yakun Wang, Song Liu, and Mark Beaumont.
+\newblock Direct {F}isher score estimation for likelihood maximization.
+\newblock In \emph{Advances in Neural Information Processing Systems}, volume~38, pages 87571--87604, 2025.
+
+\bibitem[Kingma and Ba(2015)]{kingma2015adam}
+Diederik~P Kingma and Jimmy Ba.
+\newblock Adam: A method for stochastic optimization.
+\newblock In \emph{International Conference on Learning Representations}, 2015.
+
+\bibitem[Lawrence(2004)]{lawrence2004gaussian}
+Neil~D Lawrence.
+\newblock {G}aussian process latent variable models for visualisation of high dimensional data.
+\newblock In \emph{Advances in Neural Information Processing Systems}, volume~16, 2004.
+
+\bibitem[LeCun et~al.(1998)LeCun, Cortes, and Burges]{mnist1998uci}
+Yann LeCun, Corinna Cortes, and Christopher J.~C. Burges.
+\newblock {MNIST Database of Handwritten Digits}, 1998.
+
+\bibitem[Lee(2018)]{lee2018riemannian}
+John~M Lee.
+\newblock \emph{Introduction to Riemannian Manifolds}.
+\newblock Springer, 2nd edition, 2018.
+
+\bibitem[Lipman et~al.(2023)Lipman, Chen, Ben-Hamu, Nickel, and Le]{lipman2022flow}
+Yaron Lipman, Ricky~TQ Chen, Heli Ben-Hamu, Maximilian Nickel, and Matt Le.
+\newblock Flow matching for generative modeling.
+\newblock In \emph{International Conference on Learning Representations}, 2023.
+
+\bibitem[Liu et~al.(2023)Liu, Gong, and Liu]{liu_flow_2022}
+Xingchao Liu, Chengyue Gong, and Qiang Liu.
+\newblock Flow straight and fast: Learning to generate and transfer data with rectified flow.
+\newblock In \emph{International Conference on Learning Representations}, 2023.
+\newblock URL \url{https://openreview.net/forum?id=XVjTT1nw5z}.
+
+\bibitem[Loaiza-Ganem et~al.(2024)Loaiza-Ganem, Ross, Hosseinzadeh, Caterini, and Cresswell]{loaiza2024deep}
+Gabriel Loaiza-Ganem, Brendan~Leigh Ross, Rasa Hosseinzadeh, Anthony~L. Caterini, and Jesse~C. Cresswell.
+\newblock Deep generative models through the lens of the manifold hypothesis: A survey and new connections.
+\newblock \emph{Transactions on Machine Learning Research}, 2024.
+\newblock URL \url{https://openreview.net/forum?id=a90WpmSi0I}.
+
+\bibitem[Makkuva et~al.(2020)Makkuva, Taghvaei, Oh, and Lee]{makkuva2020optimal}
+Ashok~Vardhan Makkuva, Amirhossein Taghvaei, Sewoong Oh, and Jason Lee.
+\newblock Optimal transport mapping via input convex neural networks.
+\newblock In \emph{International Conference on Machine Learning}, pages 6672--6681. PMLR, 2020.
+
+\bibitem[Narayanan and Mitter(2010)]{narayanan2010sample}
+Hariharan Narayanan and Sanjoy Mitter.
+\newblock Sample complexity of testing the manifold hypothesis.
+\newblock In \emph{Advances in Neural Information Processing Systems}, volume~23, 2010.
+
+\bibitem[Nene et~al.(1996)Nene, Nayar, and Murase]{CAVE_0188}
+S.A. Nene, S.K. Nayar, and H.~Murase.
+\newblock {C}olumbia {O}bject {I}mage {L}ibrary ({C}{O}{I}{L}-20).
+\newblock Technical Report CUCS-005-96, Department of Computer Science, Columbia University, Feb 1996.
+
+\bibitem[Ozakin and Gray(2009)]{ozakin2009submanifold}
+Arkadas Ozakin and Alexander~G Gray.
+\newblock Submanifold density estimation.
+\newblock In \emph{Advances in Neural Information Processing Systems}, volume~22, 2009.
+
+\bibitem[Pope et~al.(2021)Pope, Zhu, Abdelkader, Goldblum, and Goldstein]{pope2021intrinsic}
+Phil Pope, Chen Zhu, Ahmed Abdelkader, Micah Goldblum, and Tom Goldstein.
+\newblock The intrinsic dimension of images and its impact on learning.
+\newblock In \emph{International Conference on Learning Representations}, 2021.
+
+\bibitem[Robbins and Monro(1951)]{robbins1951stochastic}
+Herbert Robbins and Sutton Monro.
+\newblock A stochastic approximation method.
+\newblock \emph{The Annals of Mathematical Statistics}, 22\penalty0 (3):\penalty0 400--407, 1951.
+
+\bibitem[Roweis and Saul(2000)]{roweis2000nonlinear}
+Sam~T Roweis and Lawrence~K Saul.
+\newblock Nonlinear dimensionality reduction by locally linear embedding.
+\newblock \emph{Science}, 290\penalty0 (5500):\penalty0 2323--2326, 2000.
+
+\bibitem[Sharrock et~al.(2024)Sharrock, Simons, Liu, and Beaumont]{sharrock2024sequential}
+Louis Sharrock, Jack Simons, Song Liu, and Mark Beaumont.
+\newblock Sequential neural score estimation: Likelihood-free inference with conditional score based diffusion models.
+\newblock In \emph{International Conference on Machine Learning}, pages 44565--44602. PMLR, 2024.
+
+\bibitem[Singer and Wu(2012)]{singer2012vector}
+Amit Singer and Hau-Tieng Wu.
+\newblock Vector diffusion maps and the connection {L}aplacian.
+\newblock \emph{Communications on Pure and Applied Mathematics}, 65\penalty0 (8):\penalty0 1067--1144, 2012.
+\newblock \doi{10.1002/cpa.21395}.
+
+\bibitem[Sober and Levin(2020)]{sober2020manifold}
+Barak Sober and David Levin.
+\newblock Manifold approximation by moving least-squares projection ({MMLS}).
+\newblock \emph{Constructive Approximation}, 52\penalty0 (3):\penalty0 433--478, 2020.
+
+\bibitem[Song et~al.(2021)Song, Sohl-Dickstein, Kingma, Kumar, Ermon, and Poole]{song2021scorebased}
+Yang Song, Jascha Sohl-Dickstein, Diederik~P Kingma, Abhishek Kumar, Stefano Ermon, and Ben Poole.
+\newblock Score-based generative modeling through stochastic differential equations.
+\newblock In \emph{International Conference on Learning Representations}, 2021.
+
+\bibitem[Stanczuk et~al.(2024)Stanczuk, Batzolis, Deveney, and Sch{\"o}nlieb]{stanczuk2024diffusion}
+Jan~Pawel Stanczuk, Georgios Batzolis, Teo Deveney, and Carola-Bibiane Sch{\"o}nlieb.
+\newblock Diffusion models encode the intrinsic dimension of data manifolds.
+\newblock In \emph{Proceedings of the 41st International Conference on Machine Learning}, volume 235 of \emph{Proceedings of Machine Learning Research}, pages 46412--46440. PMLR, 2024.
+\newblock URL \url{https://proceedings.mlr.press/v235/stanczuk24a.html}.
+
+\bibitem[Tipping and Bishop(1999)]{tipping1999probabilistic}
+Michael~E Tipping and Christopher~M Bishop.
+\newblock Probabilistic principal component analysis.
+\newblock \emph{Journal of the Royal Statistical Society: Series B}, 61\penalty0 (3):\penalty0 611--622, 1999.
+
+\bibitem[Tong et~al.(2024)Tong, Fatras, Malkin, Huguet, Zhang, Rector-Brooks, Wolf, and Bengio]{tong2024improving}
+Alexander Tong, Kilian Fatras, Nikolay Malkin, Guillaume Huguet, Yanlei Zhang, Jarrid Rector-Brooks, Guy Wolf, and Yoshua Bengio.
+\newblock Improving and generalizing flow-based generative models with minibatch optimal transport.
+\newblock \emph{Transactions on Machine Learning Research}, 2024.
+
+\bibitem[Tyagi et~al.(2013)Tyagi, Vural, and Frossard]{tyagi2013tangent}
+Hemant Tyagi, Elif Vural, and Pascal Frossard.
+\newblock Tangent space estimation for smooth embeddings of {R}iemannian manifolds.
+\newblock \emph{Information and Inference: A Journal of the IMA}, 2\penalty0 (1):\penalty0 69--114, 2013.
+\newblock \doi{10.1093/imaiai/iat003}.
+
+\bibitem[Vincent(2011)]{vincent2011connection}
+Pascal Vincent.
+\newblock A connection between score matching and denoising autoencoders.
+\newblock \emph{Neural Computation}, 23\penalty0 (7):\penalty0 1661--1674, 2011.
+
+\bibitem[Yao and Xia(2025)]{yao2025manifold}
+Zhigang Yao and Yuqing Xia.
+\newblock Manifold fitting under unbounded noise.
+\newblock \emph{Journal of Machine Learning Research}, 26\penalty0 (45):\penalty0 1--55, 2025.
+
+\end{thebibliography}

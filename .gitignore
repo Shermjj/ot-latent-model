@@ -1,0 +1,19 @@
+.DS_Store
+docs/
+.venv*/
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.ruff_cache/
+runs/
+# LaTeX build files
+arxiv/*.aux
+arxiv/*.blg
+arxiv/*.fdb_latexmk
+arxiv/*.fls
+arxiv/*.log
+arxiv/*.out
+arxiv/*.synctex.gz

@@ -1,0 +1,65 @@
+{
+  "study": "images/frey_faces",
+  "dataset": "frey_faces",
+  "queries": [177, 489, 765, 1634, 1804, 1895],
+  "conditions": [
+    {"count": 5, "dimension": 2, "family": "count_dimension", "mmls_degree": 1, "radius": 1.0},
+    {"count": 10, "dimension": 2, "family": "count_dimension", "mmls_degree": 1, "radius": 1.0},
+    {"count": 20, "dimension": 2, "family": "count_dimension", "mmls_degree": 1, "radius": 1.0},
+    {"count": 40, "dimension": 2, "family": "count_dimension", "mmls_degree": 1, "radius": 1.0},
+    {"count": 50, "dimension": 2, "family": "count_dimension", "mmls_degree": 1, "radius": 1.0},
+    {"count": 20, "dimension": 1, "family": "count_dimension", "mmls_degree": 1, "radius": 1.0},
+    {"count": 20, "dimension": 3, "family": "count_dimension", "mmls_degree": 1, "radius": 1.0},
+    {"count": 20, "dimension": 4, "family": "count_dimension", "mmls_degree": 1, "radius": 1.0},
+    {"count": 20, "dimension": 5, "family": "count_dimension", "mmls_degree": 1, "radius": 1.0},
+    {"count": 25, "dimension": 2, "family": "radius", "mmls_degree": 1, "radius": 0.9},
+    {"count": 25, "dimension": 2, "family": "radius", "mmls_degree": 1, "radius": 1.0},
+    {"count": 25, "dimension": 2, "family": "radius", "mmls_degree": 1, "radius": 1.1},
+    {"count": 25, "dimension": 2, "family": "radius", "mmls_degree": 1, "radius": 1.2},
+    {"count": 25, "dimension": 2, "family": "radius", "mmls_degree": 1, "radius": 1.3},
+    {"count": 25, "dimension": 5, "family": "radius", "mmls_degree": 1, "radius": 0.9},
+    {"count": 25, "dimension": 5, "family": "radius", "mmls_degree": 1, "radius": 1.0},
+    {"count": 25, "dimension": 5, "family": "radius", "mmls_degree": 1, "radius": 1.1},
+    {"count": 25, "dimension": 5, "family": "radius", "mmls_degree": 1, "radius": 1.2},
+    {"count": 25, "dimension": 5, "family": "radius", "mmls_degree": 1, "radius": 1.3}
+  ],
+  "model": {
+    "grid": "cosine",
+    "path": "data/frey_faces/flow.pt",
+    "steps": 96
+  },
+  "fsm": {
+    "learning_rate": 0.08,
+    "normal_multiplier": 0.1,
+    "ridge": 1.0,
+    "summary": "projected",
+    "updates": 80,
+    "width": 0.2
+  },
+  "baselines": {
+    "mmls_bandwidth": 0.2,
+    "mmls_degree": 1
+  },
+  "evaluation": {
+    "mmls_projection_starts": 32,
+    "projection_starts": 16,
+    "refine_flow": false
+  },
+  "statistics": {
+    "unit": "template_repeat"
+  },
+  "training": {
+    "architecture": "pixel",
+    "center": true,
+    "hidden_dim": 192,
+    "learning_rate": 0.0003,
+    "updates": 7500,
+    "weight_decay": 1e-05
+  },
+  "panels": {
+    "count": {"pilot": {"count": [5, 50], "query_id": ["177", "1895"], "repeat": [0, 1]}, "where": {"dimension": 2, "family": "count_dimension"}, "x": "count"},
+    "dimension": {"pilot": {"dimension": [1, 3, 4, 5], "query_id": ["177", "1895"], "repeat": [0, 1]}, "where": {"count": 20, "family": "count_dimension"}, "x": "dimension"},
+    "radius_m2": {"pilot": {"query_id": ["177", "1895"], "radius": [0.9, 1.3], "repeat": [0, 1]}, "where": {"dimension": 2, "family": "radius"}, "x": "radius"},
+    "radius_m5": {"pilot": {"query_id": ["177", "1895"], "radius": [0.9, 1.3], "repeat": [0, 1]}, "where": {"dimension": 5, "family": "radius"}, "x": "radius"}
+  }
+}

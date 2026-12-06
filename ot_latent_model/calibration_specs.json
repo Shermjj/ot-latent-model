@@ -1,0 +1,76 @@
+{
+  "seed": 0,
+  "repeats": [0, 1],
+  "timeout_seconds": 3600,
+  "ridge_multipliers": [0.1, 1.0, 10.0],
+  "families": {
+    "circle2d": {
+      "study": "synthetic/circle2d",
+      "ridge_reference": 0.001,
+      "cases": [{"query_id": "circle", "count": 32, "dimension": 1, "radius": 0.4}]
+    },
+    "curves": {
+      "study": "synthetic/curves",
+      "ridge_reference": 0.001,
+      "degrees": [1, 2],
+      "bandwidths": [0.75, 1.5, 3.0],
+      "cases": [
+        {"query_id": "circle_r3", "count": 32, "dimension": 1, "radius": 0.4},
+        {"query_id": "wavy_ring_r2", "count": 32, "dimension": 1, "radius": 0.4}
+      ]
+    },
+    "spheres": {
+      "study": "synthetic/spheres",
+      "ridge_reference": 0.001,
+      "degrees": [1, 2],
+      "bandwidths": [0.75, 1.5, 3.0],
+      "cases": [
+        {"query_id": "sphere", "count": 64, "dimension": 1, "radius": 0.4},
+        {"query_id": "sphere", "count": 64, "dimension": 5, "radius": 0.4, "initialization": "local_pca"}
+      ]
+    },
+    "mnist": {
+      "study": "images/mnist_rotation",
+      "ridge_reference": 1.0,
+      "degrees": [1, 2, 4],
+      "bandwidths": [0.75, 1.5, 3.0],
+      "cases": [
+        {"query_id": "45293:rotation", "query_angle": 20, "count": 5, "dimension": 1, "radius": 20},
+        {"query_id": "6957:rotation", "query_angle": 20, "count": 50, "dimension": 1, "radius": 20}
+      ]
+    },
+    "coil20": {
+      "study": "images/coil20",
+      "ridge_reference": 1.0,
+      "degrees": [1, 2, 3],
+      "bandwidths": [2.5, 5.0, 10.0],
+      "evaluation": {"mmls_projection_starts": null},
+      "cases": [
+        {"query_id": "6", "count": 4, "dimension": 1, "radius": 20},
+        {"query_id": "30", "count": 4, "dimension": 1, "radius": 60}
+      ]
+    },
+    "frey_faces": {
+      "study": "images/frey_faces",
+      "ridge_reference": 0.1,
+      "degrees": [1, 2, 3],
+      "bandwidths": [0.2, 0.4, 4.0],
+      "evaluation": {"mmls_projection_starts": 64, "projection_updates": 400},
+      "cases": [
+        {"query_id": "1104", "count": 20, "dimension": 2, "radius": 1.0, "family": "count_dimension"},
+        {"query_id": "271", "count": 20, "dimension": 5, "radius": 1.0, "family": "count_dimension"}
+      ]
+    },
+    "head_turning": {
+      "study": "images/head_turning",
+      "ridge_reference": 0.1,
+      "degrees": [1, 2, 3],
+      "bandwidths": [0.75, 1.5, 3.0],
+      "evaluation": {"projection_starts": 16, "projection_updates": 400},
+      "cases": [
+        {"query_id": "539", "count": 20, "dimension": 2, "radius": 1.0, "family": "count_dimension"},
+        {"query_id": "901", "count": 20, "dimension": 5, "radius": 1.0, "family": "count_dimension"}
+      ]
+    }
+  }
+}
