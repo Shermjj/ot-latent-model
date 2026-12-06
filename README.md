@@ -1,5 +1,8 @@
 # Local Manifold Identification with Latent Linear Models and OT Flows
 
+This repository contains the code and manuscript for an extended version of our
+[NeurIPS 2026 paper](https://neurips.cc/virtual/2026/loc/sydney/poster/152505).
+
 Given observations near a query point `q` and a pretrained OT flow `G`
 (trained with OT-CFM), the method estimates the local manifold around `q`. It
 fits an affine subspace in the flow's latent space and pushes it through `G`, which
